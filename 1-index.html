@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reachout: cold emails to Indian startup founders</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Reachout</h1><p>Add your background, find the founders worth writing to, review a personal email, track the replies.</p>
+<nav id="steps"><button data-s="1" class="on">1 Background</button><button data-s="2">2 People</button><button data-s="3">3 Profile</button><button data-s="4">4 Email</button><button data-s="5">5 Track</button></nav></header>
+<main>
+<section id="s1"><h2>Your background</h2>
+<p class="hint">Paste your CV text or a short profile, or upload a .txt/.md file. Nothing leaves your browser.</p>
+<textarea id="cv" rows="12" placeholder="Name, college, skills, projects, internships, interests..."></textarea>
+<div class="row"><input type="file" id="file" accept=".txt,.md"><button id="sample" class="ghost">Load sample profile</button><button id="extract" class="primary">Extract facts</button></div>
+<div id="facts" class="card" hidden></div></section>
+<section id="s2" hidden><h2>People worth writing to</h2><p class="hint">Ranked by what you share with each founder and company. Each row says why.</p>
+<div class="row"><label>City <select id="cityf"><option value="">Any</option></select></label><label>Sector <select id="sectf"><option value="">Any</option></select></label></div>
+<div id="list"></div></section>
+<section id="s3" hidden><div id="prof"></div></section>
+<section id="s4" hidden><h2>Review and send</h2><div id="mail"></div></section>
+<section id="s5" hidden><h2>Outreach tracker</h2><div class="row"><button id="csv" class="ghost">Export CSV</button><button id="reset" class="ghost">Clear tracker</button></div><table id="trk"></table></section>
+</main>
+<footer>Seed data: 17 companies, founder facts from the cited public pages. No emails are stored and nothing is sent to founders. Test sends go to your own address.</footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
